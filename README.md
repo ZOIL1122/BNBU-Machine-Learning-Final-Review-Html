@@ -8,7 +8,7 @@ Interactive single-file review guides for **DS4023 Machine Learning (2026–2027
 
 | Edition | Guide | Coverage | Highlights |
 | :--- | :--- | :--- | :--- |
-| **平时作业复盘版 (Assignments 1–5)** | [`Assignments_Review_Guide.html`](./Assignments_Review_Guide.html) | A1–A5 Theory + Core ML Code + Lec 1–8 | Problem-by-problem lecture reproduction & derivations for Assignments 1–5, filtered core ML algorithmic walkthroughs (excluding boilerplate utility tasks), 5 dedicated Canvas labs, and a 3-way split-screen drawer switching instantaneously between original Problem PDFs, redacted Answer PDFs/appendices, and Lecture PPTs. |
+| **平时作业复盘版 (Assignments 1–5)** | [`Assignments_Review_Guide.html`](./Assignments_Review_Guide.html) | A1–A5 Written Proofs & Hand-Calculations + Lec 1–8 | Problem-by-problem lecture reproduction & full written derivations for Assignments 1–5 (with all ML-algorithm coding tasks transformed directly into closed-book theoretical proofs, short-answer questions, and step-by-step hand calculations—zero code blocks), 5 dedicated Canvas labs, and a 3-way split-screen drawer switching instantaneously between original Problem PDFs, redacted Answer PDFs, and Lecture PPTs. |
 
 ## Lectures (Original Series)
 
